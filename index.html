@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grocery List</title>
+    <link rel="stylesheet" href="grocery.css">
+</head>
+<body>
+ <h1>Grocery List</h1>
+
+<div class="button">
+ <input id="itemInput" type="text" name="itemInput" placeholder="Enter an Item" >
+ <button onclick="showPurchased()" id="purchasedBtn">View Purchased</button>
+    <button onclick="showUnpurchased()" id="unpurchasedBtn">View Unpurchased</button>
+    <button onclick="showAll()" id="viewAllBtn">View All</button>
+
+</div>
+
+ <div list="list">
+    <ul id="groceryList">
+        
+    </ul>
+</div>
+   
+    
+    <!-- Link To JS -->
+     <script src="grocery.js"></script>
+</body>
+</html>
+
+
+
+

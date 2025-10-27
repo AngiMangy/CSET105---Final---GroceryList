@@ -1,0 +1,68 @@
+h1{
+  margin-bottom: 20px;
+  color: #000000;
+  text-align: center;
+}
+
+ul {
+  display: grid;
+  gap: 20px;
+  width: 70%;
+  max-width: 500px;
+  margin: 0 auto; 
+  padding: 0;
+  border-top: 6px dotted #000000;
+  border-bottom: 6px dotted #000000;
+  padding-top: 20px;
+  padding-bottom: 20px;
+  margin-top: 20px;
+}
+ 
+ body { 
+  margin: 0;
+  height: 100vh;
+  justify-content: center; 
+  align-items: center;     
+  background-color: #BFC0BF;
+  background-image: url(https://www.nshoremag.com/wp-content/uploads/2024/01/0N9A5295.jpg);
+  
+  
+} 
+
+ .button {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 20px;
+  border: 2px solid #000000;
+  box-shadow: 0 2px 8px #000000;
+  border-radius: 8px;
+  max-width: 725px;
+  margin: auto;
+  background-color: #d8a7b1;
+  height: 120px;
+   
+}
+
+#groceryList {
+  background-color: #b2ac8e;
+  border: #000000 solid 2px;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px #000000;
+  padding-left: 5%;
+  padding-right: 5%;
+  text-align: center;
+  list-style: none;
+}
+
+li{
+  font-size: 18px;
+}
+ 
+
+.purchased {
+  text-decoration: line-through;
+}
+
+ 
+  
